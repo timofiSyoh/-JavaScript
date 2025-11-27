@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Реєстрація</title>
+  <link rel="stylesheet" href="Styles.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Реєстрація</h1>
+    <form id="registrationForm">
+      <input type="text" id="username" placeholder="Назва облікового запису" title="Введіть назву облікового запису" required />
+      <input type="password" id="password" placeholder="Пароль" title="Введіть пароль" required />
+
+      <div class="radio-group">
+        <label><input type="radio" name="userType" value="private"/> Приватний користувач</label>
+        <label><input type="radio" name="userType" value="organization" /> Організація</label>
+      </div>
+
+      <div id="privateFields" class="hidden">
+        <input type="text" id="surname" placeholder="Прізвище" title="Введіть ваше прізвище" />
+        <input type="text" id="name" placeholder="Ім'я" title="Введіть ваше ім'я" />
+      </div>
+
+      <div id="organizationFields" class="hidden">
+        <input type="text" id="orgName" placeholder="Назва організації" title="Введіть назву організації" />
+        <input type="text" id="orgAddress" placeholder="Адреса організації" title="Введіть адресу організації" />
+      </div>
+
+      <button type="submit">Зареєструватися</button>
+    </form>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
